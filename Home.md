@@ -1,3 +1,3 @@
 Welcome to the hoge wiki!
 
-* [hoge](hoge)
+* [hoge](Test)
